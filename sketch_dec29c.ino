@@ -28,5 +28,4 @@ void loop()
   servo2Position  = map(pot2val, 0, 1023, 0, 180);   
   servo1.write(servo1Position);       
   servo2.write(servo2Position);       
-  delay(20);    
 }
